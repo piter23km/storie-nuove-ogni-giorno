@@ -1,0 +1,17 @@
+{"contact":"Il tuo numero","tono":-3,
+"choice":{"q":"Che cosa fai?","a":"Accendi la luce","b":"Esci di casa","cta":"Commenta A o B.\nIl prossimo episodio\nlo decidi tu."},
+"notif":{"from":"Allarme casa","text":"Porta d'ingresso aperta. Ore 02:48."},
+"lines":[
+{"say":"Sono quasi le tre di notte. Ti arriva un messaggio, dal tuo stesso numero.","p":0.9,"cap":"Sono le 02:47.\nTi scrive il tuo numero.","in":"Non accendere la luce."},
+{"say":"Allora tu gli scrivi: chi sei?","p":0.7,"out":"chi sei?"},
+{"say":"Sono te, tra dieci minuti.","p":0.9,"v":0.9,"in":"Sono te. Tra dieci minuti."},
+{"say":"Pensi che sia uno scherzo.","p":0.7,"out":"non è divertente"},
+{"say":"Il bicchiere in cucina. Adesso cade.","p":2.2,"v":0.9,"in":"Il bicchiere in cucina. Adesso cade.","sfx":"vetro"},
+{"say":"Poi arriva una notifica. La porta di casa è aperta.","p":0.9,"notif":true},
+{"say":"Nasconditi. Ma non sotto il letto.","p":0.7,"v":0.9,"in":"Nasconditi. Ma non sotto il letto.","cap":"Non sotto il letto."},
+{"say":"Tu chiedi: perché?","p":0.8,"out":"perché?"},
+{"say":"Perché lì sotto, qualcuno c'è già.","p":0.9,"v":0.86,"in":"Perché lì sotto qualcuno c'è già."},
+{"say":"E adesso, che cosa fai?","p":0.4,"scelta":true},
+{"say":"Commenta A, per accendere la luce.","p":0.35},
+{"say":"Commenta B, per uscire di casa.","p":0.45},
+{"say":"Il prossimo episodio lo decidi tu.","p":1.2}]}

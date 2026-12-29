@@ -1,8 +1,8 @@
 # uso: music.py episodio.json uscita.wav  -> musica originale (carillon + archi + basso), nessun brano di terzi
 import json,sys,numpy as np,soundfile as sf
-ep=json.load(open(sys.argv[1]));R=48000;D=ep["dur"];n=D*R;t=np.arange(n)/R;rng=np.random.default_rng(3)
+ep=json.load(open(sys.argv[1]));R=48000;D=ep["dur"];n=D*R;t=np.arange(n)/R;rng=np.random.default_rng(3+abs(ep.get('tono',0)))
 N,B,C=ep["notif"]["t"],ep["black"],ep["choice"]["t"]
-hz=lambda m:440*2**((m-69)/12)
+K=ep.get("tono",0);hz=lambda m:440*2**((m+K-69)/12)
 dry=np.zeros((n,2));pad=np.zeros((n,2))
 def put(buf,s,x,p,v):
     i=max(0,int(s*R))
@@ -22,6 +22,7 @@ BT=.62;BAR=BT*6
 # La minore, Fa, Re minore, Mi: melodia in 6/8
 ch=[(45,57,60,64),(41,57,60,65),(38,57,62,65),(40,56,59,64)]
 ml=[[76,72,69,71,72,None],[77,72,69,None,72,71],[74,69,65,69,74,None],[71,68,64,None,68,71]]
+if K: ml=[ml[i][::-1] for i in(0,1,2,3)] # variante della melodia
 b=0
 while b*BAR<D:
     s=b*BAR;c=ch[b%4];late=s>=N

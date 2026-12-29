@@ -23,5 +23,9 @@ while h<ep["black"]-.4:
     h+=np.interp(h,[h0,ep["black"]],[1.05,.6])
 for k in ep["knocks"]:
     add(k,tone([82,121,190],.4,.33,20)+rng.normal(size=int(.4*R))*np.exp(-np.arange(int(.4*R))/500)*.25)
+for q,name in ep.get("sfx",[]):
+    if name=="vetro":
+        for j in range(26): add(q+rng.exponential(.12),tone([rng.uniform(1800,7000)],.35,.10*rng.random()+.03,rng.uniform(12,30)))
+        add(q,rng.normal(size=int(.2*R))*np.exp(-np.arange(int(.2*R))/1500)*.35)
 a=np.tanh(a*1.3)*.85
 wave_=wave.open(sys.argv[2],"wb");wave_.setnchannels(1);wave_.setsampwidth(2);wave_.setframerate(R);wave_.writeframes((a*32767).astype("<i2").tobytes())
