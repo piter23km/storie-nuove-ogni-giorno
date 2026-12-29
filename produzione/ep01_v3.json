@@ -1,0 +1,82 @@
+{
+ "dur": 42,
+ "contact": "Mamma",
+ "captions": [
+  [
+   0,
+   3.9981179138321994,
+   "Sono le 02:47.\nTi scrive tua madre."
+  ],
+  [
+   24.816984126984124,
+   30.753378684807256,
+   "Chi ti sta\nscrivendo?"
+  ]
+ ],
+ "msgs": [
+  {
+   "t": 1.3,
+   "who": "in",
+   "text": "Dormi?"
+  },
+  {
+   "t": 3.7,
+   "who": "out",
+   "text": "no"
+  },
+  {
+   "t": 4.6,
+   "who": "in",
+   "text": "Sei tu in corridoio?"
+  },
+  {
+   "t": 7.23,
+   "who": "out",
+   "text": "no, sono a letto"
+  },
+  {
+   "t": 8.85,
+   "who": "in",
+   "text": "Allora chiudi la porta a chiave."
+  },
+  {
+   "t": 11.42,
+   "who": "out",
+   "text": "mamma mi fai paura"
+  },
+  {
+   "t": 13.77,
+   "who": "in",
+   "text": "Non fare rumore. Ti sente."
+  },
+  {
+   "t": 26.91,
+   "who": "in",
+   "text": "Perché non rispondi?"
+  },
+  {
+   "t": 28.56,
+   "who": "in",
+   "text": "Vedo la luce sotto la porta."
+  }
+ ],
+ "notif": {
+  "t": 17.01,
+  "end": 24.47,
+  "from": "Papà",
+  "text": "Siamo in ospedale dalla nonna, niente di grave. Non volevamo svegliarti. Mamma ha dimenticato il telefono a casa."
+ },
+ "black": 30.75,
+ "knocks": [
+  31.05,
+  31.5,
+  31.95
+ ],
+ "choice": {
+  "t": 32.65,
+  "q": "Che cosa fai?",
+  "a": "Apri la porta",
+  "b": "Scrivi: «chi sei?»",
+  "cta": "Commenta A o B.\nIl prossimo episodio\nlo decidi tu."
+ }
+}

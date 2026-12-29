@@ -1,0 +1,15 @@
+{"dur":42,"contact":"Mamma",
+"captions":[[0,4.6,"Sono le 02:47.\nTi scrive tua madre."],[27.2,34.9,"Il telefono di mamma\nè in casa."]],
+"msgs":[
+{"t":0.6,"who":"in","text":"Dormi?"},
+{"t":2.7,"who":"out","text":"no"},
+{"t":5.4,"who":"in","text":"Sei tu in corridoio?"},
+{"t":8.0,"who":"out","text":"no, sono a letto"},
+{"t":11.0,"who":"in","text":"Allora chiudi la porta a chiave."},
+{"t":14.0,"who":"out","text":"mamma mi fai paura"},
+{"t":17.0,"who":"in","text":"Non fare rumore. Ti sente."},
+{"t":30.0,"who":"in","text":"Perché non rispondi?"},
+{"t":32.2,"who":"in","text":"Vedo la luce sotto la porta."}],
+"notif":{"t":20,"end":27.2,"from":"Papà","text":"Siamo in ospedale dalla nonna, niente di grave. Non volevamo svegliarti. Mamma ha dimenticato il telefono a casa."},
+"black":35,"knocks":[35.3,35.75,36.2],
+"choice":{"t":37,"q":"Che cosa fai?","a":"Apri la porta","b":"Scrivi: «chi sei?»","cta":"Commenta A o B.\nL'episodio 2 lo decidi tu."}}
