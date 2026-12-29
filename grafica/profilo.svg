@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080">
+<defs>
+<radialGradient id="bg" cx=".5" cy=".47" r=".62"><stop offset="0" stop-color="#2a1218"/><stop offset=".6" stop-color="#0d0a10"/><stop offset="1" stop-color="#050609"/></radialGradient>
+<linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8404f"/><stop offset="1" stop-color="#9c2433"/></linearGradient>
+<radialGradient id="i" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e9a23b"/><stop offset=".7" stop-color="#b8501f"/><stop offset="1" stop-color="#4a1712"/></radialGradient>
+<clipPath id="e"><path d="M392 520Q540 372 688 520Q540 668 392 520Z"/></clipPath>
+</defs>
+<rect width="1080" height="1080" fill="url(#bg)"/>
+<g transform="translate(540 540) scale(1.1) translate(-540 -555)">
+<path d="M330 290H750A150 150 0 0 1 900 440V600A150 150 0 0 1 750 750H440C400 810 330 850 240 858C282 818 296 782 294 745A150 150 0 0 1 180 600V440A150 150 0 0 1 330 290Z" fill="url(#b)"/>
+<circle cx="298" cy="520" r="50" fill="#f6e9dc"/><circle cx="782" cy="520" r="50" fill="#f6e9dc"/>
+<path d="M392 520Q540 372 688 520Q540 668 392 520Z" fill="#f6e9dc"/>
+<g clip-path="url(#e)"><circle cx="540" cy="520" r="72" fill="url(#i)"/><ellipse cx="540" cy="520" rx="21" ry="62" fill="#0a0709"/><circle cx="566" cy="488" r="13" fill="#fff"/></g>
+</g></svg>
