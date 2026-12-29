@@ -7,3 +7,4 @@
 2. Scrivere `episodi/epNN.json` prendendo `ep02.json` come modello (`tono` cambia la musica; `sfx: "vetro"` è facoltativo).
 3. `M=... W=cartella_di_lavoro bash crea.sh NN`: crea `../video/epNN.mp4`. Le righe con punteggio sotto 0.90 vanno lette e, se la trascrizione è sbagliata, riscritte. Guardare sempre `W/epNN/fogli.png`.
 4. Commit e push su `main`, poi programmare con il link raw che contiene l'hash del commit.
+5. Copertina, sempre: `node copertina.js NN "Titolo" "Messaggio nel fumetto"` crea `../copertine/epNN.jpg`. Titolo breve, guardarla prima di usarla, poi passare il link raw in `videoThumbnailUrl` quando si programma il Reel (dopo l'uscita non si può più aggiungere da Metricool).
