@@ -1,0 +1,16 @@
+{"contact":"Quelli svegli","tono":2,
+"choice":{"q":"Che cosa fai?","a":"Rispondi ad Anna","b":"Spegni il telefono","cta":"Commenta A o B.\nIl prossimo episodio\nlo decidi tu."},
+"notif":{"from":"Anna","text":"Ciao, sono la vicina del terzo piano. Sei in casa?"},
+"lines":[
+{"say":"Non rispondere mai ad Anna.","p":0.8,"v":0.92,"cap":"Non rispondere\nad Anna.","in":"Non rispondere mai ad Anna."},
+{"say":"Sono quasi le tre di notte, e sei in un gruppo che non conosci.","p":0.7,"out":"chi siete?"},
+{"say":"Siamo i tuoi vicini. Siamo tutti svegli.","p":0.8,"in":"I tuoi vicini. Siamo tutti svegli."},
+{"say":"Anna dice di abitare al terzo piano.","p":0.8,"in":"Anna dice di abitare al terzo piano."},
+{"say":"Tu chiedi: perché?","p":0.8,"out":"perché?"},
+{"say":"Il terzo piano è vuoto da dieci anni.","p":1.0,"v":0.88,"in":"Il terzo piano è vuoto da dieci anni.","cap":"Il terzo piano\nè vuoto."},
+{"say":"In quel momento, ti arriva un messaggio. È Anna.","p":1.6,"notif":true},
+{"say":"Se lo hai letto, lei adesso lo sa.","p":0.9,"v":0.88,"in":"Se lo hai letto, lei adesso lo sa."},
+{"say":"E adesso, che cosa fai?","p":0.4,"scelta":true},
+{"say":"Commenta A, per rispondere ad Anna.","p":0.35},
+{"say":"Commenta B, per spegnere il telefono.","p":0.45},
+{"say":"Il prossimo episodio lo decidi tu.","p":1.2}]}

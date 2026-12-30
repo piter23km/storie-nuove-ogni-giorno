@@ -1,0 +1,16 @@
+{"contact":"Mamma","tono":0,
+"choice":{"q":"Che cosa fai?","a":"Cerca la porta","b":"Chiama papà","cta":"Commenta A o B.\nIl prossimo episodio\nlo decidi tu."},
+"notif":{"from":"Papà","text":"Se senti dei rumori, non scendere in cantina. Ti spiego quando torno."},
+"lines":[
+{"say":"Avete deciso voi. Tu gli scrivi: chi sei?","p":1.0,"cap":"Avete scelto B:\n«chi sei?»","in":"Vedo la luce sotto la porta.","out":"chi sei?"},
+{"say":"Quello che dorme sotto di te.","p":0.9,"v":0.88,"in":"Quello che dorme sotto di te."},
+{"say":"Ma tu abiti al piano terra.","p":0.7,"out":"abito al piano terra"},
+{"say":"E lui ti risponde: lo so.","p":1.0,"v":0.9,"in":"Lo so."},
+{"say":"Poi ti scrive papà. Se senti dei rumori, non scendere in cantina.","p":0.9,"notif":true},
+{"say":"Ma in casa vostra, non c'è nessuna cantina.","p":1.0,"v":0.9,"cap":"Non avete\nuna cantina."},
+{"say":"Eppure, da sotto il pavimento, qualcuno bussa.","p":1.0,"v":0.9},
+{"say":"Digli che la porta, l'ha lasciata aperta lui.","p":0.9,"v":0.88,"in":"Digli che la porta l'ha lasciata aperta lui."},
+{"say":"E adesso, che cosa fai?","p":0.4,"scelta":true},
+{"say":"Commenta A, per cercare la porta.","p":0.35},
+{"say":"Commenta B, per chiamare papà.","p":0.45},
+{"say":"Il prossimo episodio lo decidi tu.","p":1.2}]}
