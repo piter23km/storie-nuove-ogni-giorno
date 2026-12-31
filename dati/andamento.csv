@@ -1,3 +1,5 @@
 data,ora,piattaforma,episodio,id,visualizzazioni,mi_piace,commenti,voti_a,voti_b,nota
 2026-12-30,08:41,youtube,01,LRxhMWfiU3I,1015,12,8,0,3,voti contati uno per persona
 2026-12-30,08:41,youtube,02,9vl00H0TiHw,2,0,0,0,0,quasi non distribuito
+2026-12-31,08:41,youtube,01,LRxhMWfiU3I,1145,16,8,,,voti non ricontati
+2026-12-31,08:41,youtube,02,9vl00H0TiHw,18,1,8,1,0,otto commenti della stessa persona: un voto

@@ -1,0 +1,16 @@
+{"contact":"Il tuo numero","tono":-3,
+"choice":{"q":"Che cosa fai?","a":"Copri lo specchio","b":"Ti avvicini","cta":"Commenta A o B.\nIl prossimo episodio\nlo decidi tu."},
+"notif":{"from":"Allarme casa","text":"Porta d'ingresso chiusa dall'interno."},
+"lines":[
+{"say":"Avete scelto di accendere la luce.","p":0.9,"cap":"Avete scelto A:\naccendi la luce.","in":"Ti avevo detto di non accenderla."},
+{"say":"Guardi sotto il letto. Non c'è nessuno.","p":0.8,"out":"qui non c'è nessuno"},
+{"say":"Adesso, guarda lo specchio.","p":1.0,"v":0.88,"in":"Adesso guarda lo specchio."},
+{"say":"Nello specchio, la luce è ancora spenta.","p":1.1,"v":0.9,"cap":"Nello specchio\nla luce è spenta."},
+{"say":"E là dentro, qualcuno è seduto sul tuo letto.","p":1.0,"v":0.9},
+{"say":"Tu gli scrivi: che cosa vuoi?","p":0.9,"out":"che cosa vuoi?"},
+{"say":"Voglio uscire. Mancano cinque minuti.","p":1.0,"v":0.88,"in":"Voglio uscire. Mancano cinque minuti."},
+{"say":"Poi arriva una notifica. La porta di casa è chiusa, dall'interno.","p":1.0,"notif":true},
+{"say":"E adesso, che cosa fai?","p":0.4,"scelta":true},
+{"say":"Commenta A, per coprire lo specchio.","p":0.35},
+{"say":"Commenta B, per avvicinarti.","p":0.45},
+{"say":"Il prossimo episodio lo decidi tu.","p":1.2}]}

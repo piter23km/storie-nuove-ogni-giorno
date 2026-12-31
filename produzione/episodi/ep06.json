@@ -1,0 +1,15 @@
+{"contact":"Papà","tono":-2,
+"choice":{"q":"Che cosa fai?","a":"Fai entrare papà","b":"Chiudi la tua porta","cta":"Commenta A o B.\nIl prossimo episodio\nlo decidi tu."},
+"notif":{"from":"Mamma","text":"Chi sta camminando in corridoio?"},
+"lines":[
+{"say":"Sono quasi le tre di notte. Ti scrive tuo padre.","p":0.8,"cap":"Sono le 02:47.\nTi scrive tuo padre.","in":"Sono sotto casa. Mi apri?"},
+{"say":"Ha perso le chiavi di casa.","p":0.7,"in":"Ho perso le chiavi."},
+{"say":"Ma tu lo senti russare, nella stanza accanto.","p":0.9,"cap":"Papà dorme\nnella stanza accanto.","out":"ma tu stai dormendo di là"},
+{"say":"Quello, non sono io.","p":1.0,"v":0.86,"in":"Quello non sono io."},
+{"say":"Guardi dalla finestra. Sotto casa c'è papà, e ti saluta con la mano.","p":0.9,"in":"Mi vedi? Sono qui."},
+{"say":"E nella stanza accanto, nessuno russa più.","p":1.1,"v":0.88},
+{"say":"Poi ti scrive mamma: chi sta camminando in corridoio?","p":1.1,"notif":true},
+{"say":"E adesso, che cosa fai?","p":0.4,"scelta":true},
+{"say":"Commenta A, per far entrare papà.","p":0.35},
+{"say":"Commenta B, per chiudere la tua porta.","p":0.45},
+{"say":"Il prossimo episodio lo decidi tu.","p":1.2}]}

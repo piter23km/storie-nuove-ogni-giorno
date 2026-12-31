@@ -1,1 +1,2 @@
 - 2026-12-30, episodio 4: la storia nuova si apre con l'avvertimento invece che con "Sono quasi le tre di notte". Confrontare la distribuzione con gli episodi 1 e 2.
+- 2026-12-31: gli episodi 3 e 4 non sono usciti su YouTube (limite di 4 video al mese del piano gratuito di Metricool). La prova dell'inizio diverso vale quindi solo su Instagram. YouTube sospeso in attesa di una decisione.
