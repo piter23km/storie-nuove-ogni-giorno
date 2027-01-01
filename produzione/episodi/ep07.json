@@ -1,0 +1,15 @@
+{"contact":"Mamma","tono":0,
+"choice":{"q":"Che cosa fai?","a":"Apri la botola","b":"Esci di casa","cta":"Commenta A o B.\nIl prossimo episodio\nlo decidi tu."},
+"notif":{"from":"Papà, dal lavoro","text":"Ti scrivo da qui. Il mio telefono l'ho perso ieri."},
+"lines":[
+{"say":"Il telefono di papà squilla, sotto il pavimento.","p":0.9,"cap":"Il telefono di papà\nsquilla sotto di te.","out":"papà dove sei?"},
+{"say":"Ma in casa vostra, non c'è nessuna cantina.","p":0.8},
+{"say":"Poi ti arriva un messaggio: l'ho sentito anch'io.","p":0.9,"v":0.9,"in":"L'ho sentito anch'io. È qui con me."},
+{"say":"Papà ti scrive dal lavoro. Il suo telefono, lo ha perso ieri.","p":1.0,"notif":true},
+{"say":"Quindi il messaggio sulla cantina, non era suo.","p":0.8},
+{"say":"Allora, da chi arrivava quel messaggio?","p":1.0,"v":0.9,"cap":"Allora chi ti ha scritto\ndella cantina?","out":"chi ha il telefono di papà?"},
+{"say":"Guarda sotto il tappeto. C'è una botola.","p":1.0,"v":0.88,"in":"Guarda sotto il tappeto. C'è una botola."},
+{"say":"E adesso, che cosa fai?","p":0.4,"scelta":true},
+{"say":"Commenta A, per aprire la botola.","p":0.35},
+{"say":"Commenta B, per uscire di casa.","p":0.45},
+{"say":"Il prossimo episodio lo decidi tu.","p":1.2}]}
