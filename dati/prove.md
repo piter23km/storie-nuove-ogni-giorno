@@ -2,3 +2,5 @@
 - 2026-12-31: gli episodi 3 e 4 non sono usciti su YouTube (limite di 4 video al mese del piano gratuito di Metricool). La prova dell'inizio diverso vale quindi solo su Instagram. YouTube sospeso in attesa di una decisione.
 - 2026-12-31: episodi 3-6 pubblicati su YouTube con Zapier.
 - 2027-01-01, episodi 7 e 8: la prima frase è subito il fatto strano, senza orario e senza riassunto della scelta. Confrontare chi scorre via nei primi 3 secondi (episodi 1-6: dal 44 al 56%).
+- Esito episodi 7 e 8: partire subito dal fatto strano non ha ridotto chi scorre via su Instagram (55-56%).
+- 2027-01-02, episodi 9 e 10: ordine invertito, storia nuova caricata per prima e alle 13:00, seguito di "Dormi?" alle 18:00. Finora su YouTube partono solo i video caricati per primi, che però erano sempre "Dormi?". La prova serve a separare le due cose.

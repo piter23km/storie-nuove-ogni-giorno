@@ -1,0 +1,15 @@
+{"contact":"Mamma","tono":0,
+"choice":{"q":"Che cosa fai?","a":"Prendi il telefono","b":"Risali la scala","cta":"Commenta A o B.\nIl prossimo episodio\nlo decidi tu."},
+"notif":{"from":"Papà, dal lavoro","text":"Sto tornando. Non scendere: la botola si chiude da sola."},
+"lines":[
+{"say":"Avete scelto di aprire la botola.","p":0.8,"cap":"Avete scelto A:\napri la botola.","in":"Finalmente. Scendi."},
+{"say":"Sotto, c'è una camera identica alla tua.","p":1.0,"v":0.9,"cap":"Sotto c'è\nla tua camera."},
+{"say":"Lo stesso letto. La stessa luce accesa.","p":0.8,"out":"perché è uguale alla mia?"},
+{"say":"L'ho copiata. Mancavi solo tu.","p":1.1,"v":0.88,"in":"L'ho copiata. Mancavi solo tu."},
+{"say":"Sul letto c'è il telefono di papà, e lo schermo è acceso.","p":0.9},
+{"say":"Poi ti scrive papà. Non scendere, la botola si chiude da sola.","p":1.0,"notif":true},
+{"say":"E sopra di te, la luce sparisce.","p":1.0,"v":0.88},
+{"say":"E adesso, che cosa fai?","p":0.4,"scelta":true},
+{"say":"Commenta A, per prendere il telefono.","p":0.35},
+{"say":"Commenta B, per risalire la scala.","p":0.45},
+{"say":"Il prossimo episodio lo decidi tu.","p":1.2}]}

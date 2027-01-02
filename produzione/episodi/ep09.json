@@ -1,0 +1,16 @@
+{"contact":"Tua sorella","tono":-1,
+"choice":{"q":"Che cosa fai?","a":"Ti nascondi","b":"Chiedi chi è","cta":"Commenta A o B.\nIl prossimo episodio\nlo decidi tu."},
+"notif":{"from":"Porta di casa","text":"Aperta adesso, con la chiave."},
+"lines":[
+{"say":"Sono quasi le tre di notte. Ti scrive tua sorella.","p":0.8,"cap":"Sono le 02:47.\nTi scrive tua sorella.","in":"Perché hai riattaccato?"},
+{"say":"Ma stanotte tu non hai chiamato nessuno.","p":0.8,"out":"non ti ho chiamata"},
+{"say":"Abbiamo parlato per un'ora.","p":0.9,"v":0.9,"in":"Abbiamo parlato per un'ora."},
+{"say":"Mi hai chiesto dove sono le chiavi di casa.","p":1.0,"v":0.9,"in":"Mi hai chiesto dove sono le chiavi di casa.","cap":"Qualcuno ha chiesto\ndelle tue chiavi."},
+{"say":"Tu le chiedi se ha risposto.","p":0.8,"out":"e tu che cosa hai detto?"},
+{"say":"Certo. Era la tua voce.","p":1.1,"v":0.88,"in":"Te l'ho detto. Era la tua voce."},
+{"say":"Poi arriva una notifica. La porta di casa è stata aperta, con la chiave.","p":1.0,"notif":true},
+{"say":"E dal corridoio, qualcuno ti chiama, con la tua voce.","p":1.0,"v":0.9},
+{"say":"E adesso, che cosa fai?","p":0.4,"scelta":true},
+{"say":"Commenta A, per nasconderti.","p":0.35},
+{"say":"Commenta B, per chiedere chi è.","p":0.45},
+{"say":"Il prossimo episodio lo decidi tu.","p":1.2}]}
